@@ -16,3 +16,18 @@ VML       0.068   0.000     0.00%    6,000      408.00       0.00
 WBC      33.460   0.660     2.01%        0        0.00       0.00
 WDS      32.130   0.630     2.00%    1,288   41,383.44     811.44
 TOTAL                                     1,664,629.73    -933.30
+
+
+Using
+  Adafruit 16-Channel 12-bit PWM/Servo Driver - I2C interface - PCA9685
+  and
+  Mini Pan-Tilt Kit - Assembled with Micro Servos
+  I want to integrate them into my robot project. I would like to
+  "control" the above Servo Driver from the PI and then attach the two
+  servos to it (powering them from the same source ie. My Benchtop Power
+  supply at 5.1V as is used to power the Pi and the amplifier, if that is
+  feasible). I would like some Python scripts to test that the servos
+  move correctly. eg. move servo 1 by x degrees et.
+  Ultimately I would like to enable the AI to control the servos through
+  a new set of tools (part of the robot program).
+  Could you create a plan for this design and the appropriate python code
